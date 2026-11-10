@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "My research spans coral population and conservation genomics, evolutionary genomics, macrogenetics and environmental DNA."
+description: "My research spans coral population and conservation genomics, evolutionary genomics, macrogenomics and environmental DNA."
 ---
 
 I am interested in how species adapt to their environment, and how they might respond to environmental disturbances e.g., climate change, harvesting, or other anthropogenic pressures.
@@ -11,9 +11,9 @@ I would like to develop my skills in quantitative genetics, temporal genomics, a
 
 My **PhD thesis** thesis employs **population and evolutionary genomics** to uncover cryptic diversity in reef corals and to understand the processes that generate and maintain it, including **speciation**, **gene flow**, reproductive isolation and local **adaptation**.
 
-My thesis centres on the brooding coral *Seriatopora hystrix* along the Great Barrier Reef, where genomic data reveal **cryptic species and habitat specialisation**: lineages that look alike but are genetically distinct and sorted across reef environments.
+My thesis centres on the brooding coral *Seriatopora hystrix* along the Great Barrier Reef, where genomic data reveal cryptic species and habitat specialisation: lineages that look alike but are genetically distinct and sorted across reef environments.
 
-Alongside this species-level work I take a **macrogenetic** view, synthesising and comparing **genetic diversity across many coral species and across space** to explore what general factors shape diversity on reefs. Related projects include estimates of genetic diversity and differentiation in the Caribbean coral *Agaricia tenuifolia*, and **causal modelling** showing that corals in more environmentally heterogeneous reefs can carry lower genetic diversity. Together this work supports efforts such as the **Reef Restoration and Adaptation Program** to conserve and restore corals in a warming ocean.
+Alongside this species-level work I take a **macrogenetic** view, synthesising and comparing genetic diversity across many coral species and across space to explore what general factors shape diversity on reefs. Related projects include estimates of genetic diversity and differentiation in the Caribbean coral *Agaricia tenuifolia*, and **causal modelling** showing that corals in more environmentally heterogeneous reefs can carry lower genetic diversity. Together this work supports efforts such as the Reef Restoration and Adaptation Program to conserve and restore corals in a warming ocean.
 
 ::: {.figure-grid}
 ![*Seriatopora hystrix* colony in the field](images/seriatopora-colony.jpg){fig-alt="Branching Seriatopora hystrix coral colony with a measuring scale"}
