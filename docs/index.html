@@ -192,15 +192,17 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page" id="quarto-document-content">
 
 
 
 
-<section class="hero">
+<!-- Keep "quarto-title-block" on this header: without it, Quarto moves the <h1> out of the hero into its own title block -->
+<header class="hero quarto-title-block">
   <div class="hero-inner">
-    <div class="hero-name">Ilha Byrne</div>
+    <h1 class="hero-name">Ilha Byrne</h1>
     <p class="tagline">PhD candidate</p>
+    <p class="lead-intro">My PhD research looks at patterns of spatial genetic variation in corals on the Great Barrier Reef and in Honduras. My work combines population and conservation genomics, evolutionary genomics and environmental DNA to connect patterns of genetic variation to the environments and evolutionary processes that produce them.</p>
     <div class="hero-social">
       <a href="mailto:ilhabyrne@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
       <a href="https://orcid.org/0000-0003-3909-2902" target="_blank" aria-label="ORCID"><i class="bi bi-person-badge-fill"></i></a>
@@ -208,7 +210,7 @@ ul.task-list li input[type="checkbox"] {
       <a href="https://www.instagram.com/biologist.byrne" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
     </div>
   </div>
-</section>
+</header>
 
 <nav class="circle-nav" aria-label="Site sections">
   <a class="circle-tab" href="about.html"><span class="circle"><i class="bi bi-person-circle"></i></span><span class="label">About</span></a>
